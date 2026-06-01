@@ -1,0 +1,8 @@
+2026-06-01 21:15:36,433 - INFO - Market Order BUY BTCUSDT
+2026-06-01 21:15:37,223 - ERROR - APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-06-01 21:18:37,819 - INFO - Market Order BUY BTCUSDT
+2026-06-01 21:18:38,659 - ERROR - APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-06-01 21:20:43,540 - INFO - Market Order BUY BTCUSDT
+2026-06-01 21:20:44,181 - INFO - {'orderId': 13709136349, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJde8155e9d99f80432b3e27', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780329044096}
+2026-06-01 21:21:05,552 - INFO - Limit Order SELL BTCUSDT
+2026-06-01 21:21:05,989 - INFO - {'orderId': 13709154315, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ5ca514ef0a32184160a3dc', 'price': '200000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780329065905}
